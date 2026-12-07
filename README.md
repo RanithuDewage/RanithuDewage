@@ -151,17 +151,26 @@ class RanithuDewage:
 
 ## 🚀 Featured Projects
 
-<div align="center">
-
-<!-- Live GitHub Pinned Repository Cards -->
-<a href="https://github.com/RanithuDewage/NoteZ-AI-Workspace-v2.0">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=RanithuDewage&repo=NoteZ-AI-Workspace-v2.0&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0&icon_color=4ADE80&border_color=1E293B" alt="NoteZ AI Workspace v2.0" />
-</a>
-<a href="https://github.com/RanithuDewage/Air-Canvs-pro-1">
-  <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=RanithuDewage&repo=Air-Canvs-pro-1&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0&icon_color=4ADE80&border_color=1E293B" alt="Air-Canvs-pro-1" />
-</a>
-
-</div>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>📝 <a href="https://github.com/RanithuDewage/NoteZ-AI-Workspace-v2.0">NoteZ AI Workspace v2.0</a></h3>
+      <p>Intelligent AI-assisted workspace engineered for smarter note-taking, knowledge management, and productivity workflows.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/RanithuDewage/NoteZ-AI-Workspace-v2.0?style=flat-square&color=22D3EE&labelColor=0D1117" alt="Stars" />
+        <img src="https://img.shields.io/github/languages/top/RanithuDewage/NoteZ-AI-Workspace-v2.0?style=flat-square&color=4ADE80&labelColor=0D1117" alt="Top Language" />
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🎨 <a href="https://github.com/RanithuDewage/Air-Canvs-pro-1">Air-Canvs-pro</a></h3>
+      <p>Gesture-controlled virtual air canvas and smart pointer powered by real-time OpenCV & MediaPipe hand landmark tracking.</p>
+      <p>
+        <img src="https://img.shields.io/github/stars/RanithuDewage/Air-Canvs-pro-1?style=flat-square&color=22D3EE&labelColor=0D1117" alt="Stars" />
+        <img src="https://img.shields.io/github/languages/top/RanithuDewage/Air-Canvs-pro-1?style=flat-square&color=4ADE80&labelColor=0D1117" alt="Top Language" />
+      </p>
+    </td>
+  </tr>
+</table>
 
 <br/>
 
@@ -170,8 +179,6 @@ class RanithuDewage:
 | 👁️ **Suspicious Behaviour Detection System** | Real-time computer vision threat detection using pose estimation and object tracking to flag behavioral anomalies. | `Python` `OpenCV` `Computer Vision` `AI Security` |
 | 🧑‍🎓 **Student Attendance System 2.0** | Desktop attendance platform combining real-time facial recognition with automated alerting and local storage. | `YOLOv8` `OpenCV` `Tkinter` `SQLite` |
 | 🧠 **AI Emotion Detection Web App** | NLP-powered web application for emotion classification engineered with static code analysis and clean architecture. | `Flask` `Watson NLP` `PyLint` `Python` |
-| 🎨 **[Air-Canvs-pro](https://github.com/RanithuDewage/Air-Canvs-pro-1)** | Gesture-controlled virtual air canvas and smart pointer powered by real-time hand landmark tracking. | `Python` `OpenCV` `MediaPipe` |
-| 📝 **[NoteZ AI Workspace v2.0](https://github.com/RanithuDewage/NoteZ-AI-Workspace-v2.0)** | Intelligent AI-assisted workspace designed for smarter note-taking and productivity workflows. | `AI` `Software Engineering` |
 
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0:090D16,50:22D3EE,100:4ADE80&height=2" width="100%" alt="divider" />
 
@@ -179,20 +186,20 @@ class RanithuDewage:
 
 <div align="center">
 
+<!-- Profile Details & Contribution Graph -->
+<p align="center">
+  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RanithuDewage&theme=tokyonight" alt="GitHub Profile Details & Contributions" />
+</p>
+
 <!-- Stats & Top Languages -->
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=RanithuDewage&show_icons=true&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0&icon_color=4ADE80&border_color=1E293B&rank_icon=github" alt="GitHub Statistics" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=RanithuDewage&layout=compact&bg_color=0D1117&title_color=22D3EE&text_color=E2E8F0&border_color=1E293B" alt="Top Languages" />
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RanithuDewage&theme=tokyonight" alt="GitHub Statistics" />
+  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RanithuDewage&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <!-- Contribution Streak -->
 <p align="center">
   <img width="85%" src="https://streak-stats.demolab.com?user=RanithuDewage&background=0D1117&border=1E293B&ring=22D3EE&fire=4ADE80&currStreakNum=FFFFFF&currStreakLabel=22D3EE&sideNums=FFFFFF&sideLabels=E2E8F0&dates=94A3B8" alt="GitHub Streak" />
-</p>
-
-<!-- Contribution Activity Graph -->
-<p align="center">
-  <img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=RanithuDewage&bg_color=0D1117&color=22D3EE&line=4ADE80&point=FFFFFF&area=true&area_color=22D3EE&hide_border=false&custom_title=Contribution%20Activity%20Graph" alt="GitHub Activity Graph" />
 </p>
 
 <!-- Animated Contribution Snake -->
