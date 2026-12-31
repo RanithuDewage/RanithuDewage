@@ -186,15 +186,15 @@ class RanithuDewage:
 
 <div align="center">
 
-<!-- Profile Details & Contribution Graph -->
+<!-- Profile Details & Contribution Graph (Auto-updated via GitHub Actions) -->
 <p align="center">
-  <img width="95%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=RanithuDewage&theme=tokyonight" alt="GitHub Profile Details & Contributions" />
+  <img width="95%" src="./profile-summary-card-output/tokyonight/0-profile-details.svg" alt="GitHub Profile Details & Contributions" />
 </p>
 
-<!-- Stats & Top Languages -->
+<!-- Stats & Top Languages (Auto-updated via GitHub Actions) -->
 <p align="center">
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=RanithuDewage&theme=tokyonight" alt="GitHub Statistics" />
-  <img width="47%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=RanithuDewage&theme=tokyonight" alt="Top Languages" />
+  <img width="47%" src="./profile-summary-card-output/tokyonight/3-stats.svg" alt="GitHub Statistics" />
+  <img width="47%" src="./profile-summary-card-output/tokyonight/1-repos-per-language.svg" alt="Top Languages" />
 </p>
 
 <!-- Contribution Streak -->
